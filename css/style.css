@@ -1,13 +1,13 @@
 :root {
-    --background: #111018;
-    --surface: #1a1824;
-    --surface-light: #242131;
-    --text: #f5f3fa;
-    --muted: #c5bfd0;
-    --accent: #b896ff;
-    --accent-dark: #8a5de8;
-    --border: #3a3449;
-    --max-width: 1100px;
+--background: #111111;
+--surface: #1a1a1a;
+--surface-light: #242424;
+--text: #f5f5f5;
+--muted: #a3a3a3;
+--accent: #e5e5e5;
+--accent-dark: #b3b3b3;
+--border: #333333;
+--max-width: 1100px;
 }
 
 * {
